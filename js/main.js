@@ -215,7 +215,7 @@
 
     const tbody = document.querySelector("#europe-table tbody");
     if (tbody) tbody.innerHTML = counted.concat(special).map(c =>
-      `<tr><td>${nameOf(c)}</td><td>${c.share === null ? "—" : c.share + "%"}</td><td>${c.year || "—"}</td><td>${c.note || ""}</td></tr>`).join("");
+      `<tr><td>${nameOf(c)}</td><td>${c.share === null ? "–" : c.share + "%"}</td><td>${c.year || "–"}</td><td>${c.note || ""}</td></tr>`).join("");
   })();
 
   /* ============================================================

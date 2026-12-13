@@ -50,10 +50,10 @@ window.DOSSIER = {
       shareNow: 23.2, shareThen: 13.4, thenYear: 2001, nowYear: 2025,
       stats: [
         ["276,032", "social homes on 1 January 2025"],
-        ["23.2<small>%</small>", "of Paris's main homes; the law requires 25%"],
+        ["23.2<small>%</small>", "of Paris's main homes are social homes; the law requires 25%"],
         ["327,000", "households on the waiting list at the end of 2025, 47% of them already Parisian"],
         ["130,316", "social homes funded since 2001, under the SRU law"],
-        ["13.4<small>%</small>", "share in 2001; it has grown by nearly three-quarters since, the biggest rise in this dossier"]
+        ["13.4<small>%</small>", "share of social homes in 2001; it has grown by nearly three-quarters since, the biggest rise in this dossier"]
       ]
     },
     berlin: {
@@ -89,7 +89,7 @@ window.DOSSIER = {
       shareNow: 5.7, shareThen: 6.7, thenYear: 2001, nowYear: 2019,
       stats: [
         ["72,327", "public homes in the city in 2019, 5.7% of all homes"],
-        ["45,981", "owned by ATER, the regional housing agency; 22,729 by the city itself"],
+        ["45,981", "public homes owned by ATER, the regional housing agency; the city owns 22,729 and rents 3,617 more from other owners"],
         ["≈18,000", "households on the waiting list"],
         ["208", "flats given to households on that list in 2024, about 85 of them from ATER"],
         ["2.6<small>%</small>", "of Italy's homes are public housing; 650,000 households are on city waiting lists"]
@@ -122,7 +122,7 @@ window.DOSSIER = {
     { key: "lv", name: "Latvia", lat: 56.95, lon: 24.11, share: 1.9, year: 2016, note: "" },
     { key: "es", name: "Spain", lat: 40.42, lon: -3.70, share: 1.1, year: 2019, note: "may include other reduced-rent housing, e.g. employer-provided" },
     { key: "ee", name: "Estonia", lat: 59.44, lon: 24.75, share: 1.1, year: 2017, note: "" },
-    { key: "pt", name: "Portugal", lat: 38.72, lon: -9.14, share: 1.1, year: 2021, note: "63,217 dwellings — down from 118,334 in 2011" },
+    { key: "pt", name: "Portugal", lat: 38.72, lon: -9.14, share: 1.1, year: 2021, note: "63,217 dwellings, down from 118,334 in 2011" },
     { key: "lt", name: "Lithuania", lat: 54.69, lon: 25.28, share: 0.8, year: 2020, note: "" },
     { key: "is", name: "Iceland", lat: 64.15, lon: -21.94, share: 11.1, year: 2016, offMap: true, note: "outside the map frame; may include student housing" },
     { key: "se", name: "Sweden", lat: 59.33, lon: 18.07, share: null, note: "city-owned housing (allmännyttan) is roughly 16% of homes, but its rents are negotiated rather than below market, so the OECD does not count it" },
