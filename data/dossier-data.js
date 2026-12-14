@@ -9,7 +9,7 @@
    lines between points are straight joins. Points listed in `est` are
    estimates and are drawn hollow. */
 window.DOSSIER = {
-  updated: "November 2026",
+  updated: "December 2026",
 
   /* ---------- six cities ----------
      sharePath: social housing as % of the city's homes, at the years the
